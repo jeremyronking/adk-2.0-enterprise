@@ -4,8 +4,6 @@
 </p>
 
 <p align="center">
-  <a href="https://adk.jking.ai"><strong>▶ Try the live demo</strong></a>
-  &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a>
   &nbsp;·&nbsp;
   <a href="#architecture">Architecture</a>
@@ -16,15 +14,13 @@
 <p align="center">
   <img alt="Go 1.26" src="https://img.shields.io/badge/go-1.26-00ADD8?style=flat-square&logo=go&logoColor=white">
   <img alt="Google ADK v2" src="https://img.shields.io/badge/google%20adk-v2.1.0-00f0ff?style=flat-square">
-  <img alt="Deployed on Cloud Run" src="https://img.shields.io/badge/cloud%20run-deployed-4285F4?style=flat-square&logo=googlecloud&logoColor=white">
 </p>
 
 A reference implementation of a multi-agent system built with the **[Google Agent Development Kit (ADK) 2.0](https://google.github.io/adk-docs/) for Go**, with a live operations UI that visualises agent execution as it happens.
 
 The demo scenario is a construction workflow: an orchestrator drives five build phases, a building inspector agent audits each one, and failed inspections trigger a repair-and-re-inspect loop — all decided by the model at runtime, not scripted.
 
-> **▶ [adk.jking.ai](https://adk.jking.ai)** — pick *Live ADK Backend Agent API* and press Start.
-> Live runs are capped at 3/day per visitor because each one calls Gemini. The simulated pipeline is unlimited.
+> The hosted demo is no longer available. Run it locally (see [Quick start](#quick-start)) and pick *Live ADK Backend Agent API* to use a real Gemini-backed run. The simulated pipeline needs no API key.
 
 ![Command Center — a completed live run, showing the interior phase after two inspector-driven repair cycles](./assets/readme/command-center.jpg)
 
@@ -73,6 +69,10 @@ cd adk-2.0-enterprise
 
 cp .env.example .env
 # Add a Gemini API key from https://aistudio.google.com/apikey
+
+![Status: Deprecated](https://img.shields.io/badge/status-deprecated%20%C2%B7%202026--12--20-lightgrey)
+
+> **Deprecated on December 20, 2026.** This experiment is no longer maintained, and its hosted demo has been shut down. It was built on LLM models that newer releases have since replaced. The code stays here for reference. Write-up: https://labs.jking.ai/projects/adk-enterprise-agent-platform
 $EDITOR .env
 
 set -a && . ./.env && set +a
